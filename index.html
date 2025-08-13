@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JL dev — Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio de JL dev: desarrollador web. Proyectos, habilidades y contacto."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <script src="./assets/js/main.js" defer></script>
+  <body>
+    <header>
+      <div class="container nav">
+        <a href="#inicio" class="brand">
+          <div class="logo" aria-hidden="true">JL</div>
+          <span aria-label="JL dev">JL dev</span>
+        </a>
+        <nav aria-label="Primary">
+          <ul>
+            <li><a href="#inicio" data-i18n="nav.inicio">Inicio</a></li>
+            <li><a href="#acerca" data-i18n="nav.acerca">Acerca de mí</a></li>
+            <li>
+              <a href="#habilidades" data-i18n="nav.habilidades">Habilidades</a>
+            </li>
+            <li>
+              <a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a>
+            </li>
+            <li><a href="#contacto" data-i18n="nav.contacto">Contacto</a></li>
+          </ul>
+        </nav>
+        <div class="actions">
+          <button id="langToggle" class="icon-btn" aria-label="Cambiar idioma">
+            ES
+          </button>
+          <button id="themeToggle" class="icon-btn" aria-label="Cambiar tema">
+            🌓
+          </button>
+          <button
+            class="burger"
+            id="burger"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+      <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <ul>
+          <li><a href="#inicio" data-i18n="nav.inicio">Inicio</a></li>
+          <li><a href="#acerca" data-i18n="nav.acerca">Acerca de mí</a></li>
+          <li>
+            <a href="#habilidades" data-i18n="nav.habilidades">Habilidades</a>
+          </li>
+          <li><a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a></li>
+          <li><a href="#contacto" data-i18n="nav.contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <main id="inicio" class="hero">
+      <div class="container wrap">
+        <div>
+          <div class="kicker" data-i18n="hero.kicker">Desarrollador Web</div>
+          <h1 data-i18n="hero.title">
+            Hola, soy JL — construyo experiencias web limpias y efectivas.
+          </h1>
+          <p class="lead" data-i18n="hero.lead">
+            Apasionado por el backend, en etapa inicial de mi carrera. Disfruto
+            aprender nuevas tecnologías y aplicarlas en proyectos reales.
+          </p>
+          <div class="cta-row">
+            <a class="btn primary" href="./cv.pdf" download data-i18n="hero.cv"
+              >Descargar CV</a
+            >
+            <a class="btn" href="#portfolio" data-i18n="hero.viewWork"
+              >Ver trabajos</a
+            >
+          </div>
+        </div>
+        <div class="card">
+          <p class="sub" data-i18n="hero.availability">
+            Disponible para proyectos freelance y oportunidades full‑time.
+          </p>
+          <div class="socials" style="margin-top: 10px">
+            <a
+              href="https://www.linkedin.com/in/jorge-luis-mieres-rodr%C3%ADguez-3ab40137a/"
+              target="_blank"
+              rel="noopener"
+              aria-label="LinkedIn"
+            >
+              <i class="fa fa-linkedin" style="font-size: 20px"></i>
+              LinkedIn
+            </a>
+            <a
+              href="https://wa.me/595971244947"
+              target="_blank"
+              rel="noopener"
+              aria-label="WhatsApp"
+            >
+              <i class="fa fa-whatsapp" style="font-size: 20px"></i>
+              WhatsApp
+            </a>
+            <a
+              href="https://github.com/jorgeluismieres"
+              target="_blank"
+              rel="noopener"
+              aria-label="GitHub"
+            >
+              <i class="fa fa-github" style="font-size: 20px"></i>
+              GitHub
+            </a>
+            <a href="mailto:jorgemierestec013@gmail.com" aria-label="Email">
+              <i class="fa fa-envelope" style="font-size: 16px"></i>
+              Email
+            </a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- About -->
+    <section id="acerca">
+      <div class="container">
+        <h2 data-i18n="about.title">Acerca de mí</h2>
+        <p class="sub" data-i18n="about.text">
+          Soy un desarrollador web con experiencia en JavaScript, React y Node.
+          Me enfoco en productos accesibles, rápidos y fáciles de mantener.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="habilidades">
+      <div class="container">
+        <h2 data-i18n="skills.title">Habilidades</h2>
+        <p class="sub" data-i18n="skills.text">
+          Tecnologías y herramientas con las que trabajo.
+        </p>
+        <div class="skills">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">Tailwind</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">TypeScript</span>
+          <span class="chip">React</span>
+          <span class="chip">Node.js</span>
+          <span class="chip">Next.js</span>
+          <span class="chip">Git</span>
+          <span class="chip">GitHub</span>
+          <span class="chip">PostgreSQL</span>
+          <span class="chip">MongoDB</span>
+          <span class="chip">Express.js</span>
+          <span class="chip">GraphQL</span>
+          <span class="chip">REST APIs</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio">
+      <div class="container">
+        <h2 data-i18n="work.title">Portfolio</h2>
+        <p class="sub" data-i18n="work.text">
+          Una selección de proyectos recientes.
+        </p>
+        <div class="grid">
+          <a class="proj" href="#" target="_blank" rel="noopener">
+            <div class="thumb" aria-hidden="true"></div>
+            <div class="body">
+              <strong data-i18n="work.card1.title"
+                >Dashboard de Analíticas</strong
+              >
+              <span class="meta" data-i18n="work.card1.meta"
+                >React · Charts · Performance</span
+              >
+            </div>
+          </a>
+          <a class="proj" href="#" target="_blank" rel="noopener">
+            <div class="thumb" aria-hidden="true"></div>
+            <div class="body">
+              <strong data-i18n="work.card2.title"
+                >E‑commerce Minimalista</strong
+              >
+              <span class="meta" data-i18n="work.card2.meta"
+                >Next.js · Stripe · SEO</span
+              >
+            </div>
+          </a>
+          <a class="proj" href="#" target="_blank" rel="noopener">
+            <div class="thumb" aria-hidden="true"></div>
+            <div class="body">
+              <strong data-i18n="work.card3.title">Landing SaaS</strong>
+              <span class="meta" data-i18n="work.card3.meta"
+                >A/B testing · Accesibilidad</span
+              >
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+      <div class="container">
+        <h2 data-i18n="contact.title">Contacto</h2>
+        <p class="sub" data-i18n="contact.text">
+          ¿Tienes una idea o proyecto? Hablemos.
+        </p>
+        <div class="socials">
+          <a href="mailto:jorgemierestec013@gmail.com">
+            <i class="fa fa-envelope" style="font-size: 16px"></i>
+            <span data-i18n="contact.email">jorgemierestec013@gmail.com</span>
+          </a>
+          <a href="https://wa.me/595971244947" target="_blank" rel="noopener">
+            <i class="fa fa-whatsapp" style="font-size: 20px"></i>
+            <span data-i18n="contact.whatsapp">WhatsApp</span>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/jorge-luis-mieres-rodr%C3%ADguez-3ab40137a/"
+            target="_blank"
+            rel="noopener"
+          >
+            <i class="fa fa-linkedin" style="font-size: 20px"></i>
+            <span>LinkedIn</span>
+          </a>
+          <a
+            href="https://github.com/jorgeluismieres"
+            target="_blank"
+            rel="noopener"
+          >
+            <i class="fa fa-github" style="font-size: 20px"></i>
+            <span>GitHub</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        © <span id="year"></span> JL dev ·
+        <span data-i18n="footer.rights">Todos los derechos reservados.</span>
+      </div>
+    </footer>
+  </body>
+</html>
